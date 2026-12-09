@@ -1,20 +1,20 @@
 {
-  "name": "discord_webhook",
-  "package": "discord-webhook",
-  "version": "1.0.0",
-  "title": "مكتبة discord_webhook — مكتبة discord_webhook للغة APL للغة APL",
-  "description": "مكتبة discord_webhook للغة APL. كلمات عربية للغة APL تلف حزمة discord_webhook.",
-  "entry": "discord_webhook_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "discord-webhook"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "discord_webhook"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-discord_webhook"
+ "name": "discord_webhook",
+ "package": "discord-webhook",
+ "version": "1.0.0",
+ "title": "مكتبة discord_webhook للغة APL",
+ "description": "مكتبة discord_webhook للغة APL. كلمات عربية للغة APL تلف حزمة discord_webhook.",
+ "entry": "discord_webhook_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "discord-webhook"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "discord_webhook"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-discord_webhook"
 }
