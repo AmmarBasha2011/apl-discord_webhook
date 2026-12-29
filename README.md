@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة discord_webhook للغة APL
 
 مكتبة discord_webhook للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `discord_webhook`.
